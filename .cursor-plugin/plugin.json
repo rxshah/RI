@@ -9,5 +9,6 @@
   "license": "MIT",
   "keywords": ["ri", "pstack", "principles", "fleet", "tuning", "verification"],
   "category": "productivity",
+  "logo": "assets/icon.png",
   "skills": "./skills/"
 }

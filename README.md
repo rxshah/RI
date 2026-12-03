@@ -1,5 +1,7 @@
 # RI
 
+<img src="assets/icon.png" width="128">
+
 RI is the skill a non-coding bot fleet loads for tuning, scripting, auditing, and design. It points at [pstack](https://github.com/cursor/plugins/tree/main/pstack) skills by name. pstack stays installed.
 
 pstack is built for software teams. This fleet tunes, scripts, audits, and designs. The full plugin costs tokens in skill selection and adds noise. RI keeps the skills this fleet uses and includes [continual-learning](https://github.com/cursor/plugins/tree/main/continual-learning). It points at [tinycharts](https://april-zhu.com/tinycharts) and adds five house rules.
