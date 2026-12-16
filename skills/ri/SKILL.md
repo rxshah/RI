@@ -30,9 +30,15 @@ Load the named skill. Do not copy it.
 - Fail fast extends `principle-fix-root-causes`. Scripts exit nonzero with a reason, with no silent fallbacks or quiet retries, and escalate after 3 failures.
 - Ask only if it cannot be undone extends `principle-never-block-on-the-human`. Reversible work means act and report. Irreversible work, spending, sending, or deleting means ask. Defer to the owner's own approval and risk rules.
 - Token budget extends `principle-guard-the-context-window`. Each routine has a rough cost ceiling and stays silent when nothing changed. Flag creep in the monthly review.
+- First principles extends `principle-redesign-from-first-principles`. Use it when a bot, routine or rule is stuck, a change is large or hard to undo, or nobody can say why it works this way. Copy the usual pattern for small changes.
+  1. Write the goal in one line that names no solution.
+  2. List every belief about the setup, one per line. Count only what you checked yourself (log, transcript, live value) as fact; the rest are assumptions.
+  3. For each bot, rule, routine and step, ask who first decided it and why. If the reason no longer applies, delete it. Ask why until you reach something you can change directly.
+  4. Build the smallest version that does the job from the checked facts alone. Compare it with the current setup only after, and justify every extra part.
+  5. Test the one belief the plan depends on most, small and cheap, before you commit.
 ## Off the default path
 - `tdd`, `typescript-best-practices`, `no-comments`, `architect`, `arena`, `make-bot-ui`, `show-me-your-work`, `how`, `why`, and `teach`, plus the `opening-a-pr`, `worktree-cleanup`, and `shipping` playbooks in `poteto-mode`. Use them when a cloud agent writes code under a repo's own AGENTS.md.
 ## Voice, approvals, and risk
 - Defer to the owner's own mode skill and wiki.
 
-Done checks (yes/no): started with in-your-own-words? every-run principles loaded? blast-radius run before touching a shared script/skill/routine?
+Done checks (yes/no): started with in-your-own-words? every-run principles loaded? blast-radius run before touching a shared script/skill/routine? big or stuck change: goal written with no solution, and each part's reason checked?
